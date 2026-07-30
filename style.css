@@ -1,0 +1,143 @@
+/* Configurações Globais para Acessibilidade */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Fonte simples e muito legível */
+    font-size: 20px; /* Tamanho de texto base ampliado */
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #111111; /* Alto contraste: texto quase preto no fundo claro */
+    padding: 15px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #003366; /* Azul escuro de alto contraste */
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+/* Menu de Navegação */
+nav {
+    background-color: #002244;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 18px 20px;
+    display: block;
+    font-size: 1.1rem;
+}
+
+nav a:hover, nav a:focus {
+    background-color: #ffcc00; /* Destaque em amarelo ao passar o mouse ou focar */
+    color: #000000;
+    outline: 3px solid #000;
+}
+
+/* Seções de Conteúdo */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section {
+    margin: 30px 0;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #003366;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #003366;
+    padding-bottom: 5px;
+}
+
+/* Cartões Informativos */
+.card {
+    background-color: #ffffff;
+    border: 2px solid #cccccc;
+    border-left: 8px solid #003366;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+/* Alertas de Golpes */
+.alerta {
+    background-color: #fff3cd; /* Amarelo suave para indicar atenção */
+    border: 2px solid #ffebaba0;
+    border-left: 8px solid #d9534f; /* Vermelho para alerta */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.alerta h3 {
+    color: #a94442;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* Seção de Ajuda e Botões Grandes */
+.secao-ajuda {
+    text-align: center;
+    background-color: #e9ecef;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.botao-emergencia {
+    display: inline-block;
+    background-color: #d9534f; /* Vermelho visível */
+    color: #ffffff;
+    padding: 18px 30px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.botao-emergencia:hover, .botao-emergencia:focus {
+    background-color: #c9302c;
+    outline: 4px solid #000000;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #555555;
+}
